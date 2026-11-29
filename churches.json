@@ -261,6 +261,32 @@
    "youtube_alt": [],
    "website": "https://www.apostolictruth.org",
    "check": "website"
+  },
+  {
+   "name": "Cornerstone Revival Center",
+   "city": "Cullman",
+   "state": "AL",
+   "country": "USA",
+   "org": "WPF",
+   "org_full": "Worldwide Pentecostal Fellowship (WPF)",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@CornerstoneRevivalCenter",
+   "youtube_alt": [],
+   "website": "https://www.crccullman.com",
+   "check": "search"
+  },
+  {
+   "name": "Pentecostals of Dothan",
+   "city": "Dothan",
+   "state": "AL",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@PentecostalsofDothan",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
   }
  ],
  "AR": [
@@ -477,8 +503,8 @@
    "city": "North Little Rock",
    "state": "AR",
    "country": "USA",
-   "org": "Other",
-   "org_full": "Independent",
+   "org": "WPF",
+   "org_full": "Worldwide Pentecostal Fellowship (WPF)",
    "pastor": "Nathan Holmes (Bishop Joel Holmes)",
    "youtube": "https://www.youtube.com/c/FPCNLR",
    "youtube_alt": [],
@@ -579,6 +605,58 @@
    "youtube_alt": [],
    "website": "https://www.cornerstonewh.org",
    "check": "search"
+  },
+  {
+   "name": "New Life Pentecostal Church",
+   "city": "Alma",
+   "state": "AR",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "A. J. Smith, III",
+   "youtube": "https://www.youtube.com/@newlifeupcalma",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
+  },
+  {
+   "name": "First United Pentecostal Church",
+   "city": "Norphlet",
+   "state": "AR",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "Nathan Dupree",
+   "youtube": "https://www.youtube.com/@norphletupc",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
+  },
+  {
+   "name": "Word Aflame Fellowship",
+   "city": "Little Rock",
+   "state": "AR",
+   "country": "USA",
+   "org": "Other",
+   "org_full": "Independent",
+   "pastor": "James G. Lumpkin Jr.",
+   "youtube": "https://www.youtube.com/@wordaflamechurchlittlerock7766",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
+  },
+  {
+   "name": "New Life Ministries",
+   "city": "North Little Rock",
+   "state": "AR",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "Mark Melton",
+   "youtube": "https://www.youtube.com/@newlifenlr",
+   "youtube_alt": [],
+   "website": "https://newlifenlr.com",
+   "check": "website"
   }
  ],
  "AZ": [
@@ -2000,6 +2078,32 @@
    "youtube_alt": [],
    "website": "http://theharborvisalia.com",
    "check": "website"
+  },
+  {
+   "name": "The Rock Church of Elk Grove",
+   "city": "Elk Grove",
+   "state": "CA",
+   "country": "USA",
+   "org": "WPF",
+   "org_full": "Worldwide Pentecostal Fellowship (WPF)",
+   "pastor": "C. Myles Young",
+   "youtube": "https://www.youtube.com/channel/UCr33HnF8kZGKkYLbLjfCCeQ",
+   "youtube_alt": [],
+   "website": "https://therockchurch.org",
+   "check": "archive"
+  },
+  {
+   "name": "Ripon House of Praise",
+   "city": "Ripon",
+   "state": "CA",
+   "country": "USA",
+   "org": "ALJC",
+   "org_full": "Assemblies of the Lord Jesus Christ (ALJC)",
+   "pastor": "Michael Espinoza",
+   "youtube": "https://www.youtube.com/@riponhouseofpraiserhop3916",
+   "youtube_alt": [],
+   "website": "https://www.riponhouseofpraise.org/",
+   "check": "website"
   }
  ],
  "CO": [
@@ -3284,6 +3388,58 @@
    "youtube_alt": [],
    "website": "http://www.larocawpb.com",
    "check": "website"
+  },
+  {
+   "name": "First United Pentecostal Church of Jacksonville",
+   "city": "Jacksonville",
+   "state": "FL",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "John Hopkins III; Alyson Hopkins",
+   "youtube": "https://www.youtube.com/@FirstUPCJax",
+   "youtube_alt": [],
+   "website": "https://www.firstupcjax.com",
+   "check": "search"
+  },
+  {
+   "name": "Pentecostals of DeLand",
+   "city": "DeLand",
+   "state": "FL",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@PentecostalsofDeLand",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
+  },
+  {
+   "name": "Soul's Port UPCI",
+   "city": "Tallahassee",
+   "state": "FL",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@SoulsPortUPC",
+   "youtube_alt": [],
+   "website": "http://www.souls-port.org/",
+   "check": "search"
+  },
+  {
+   "name": "The Pentecostals of Fruitland Park",
+   "city": "Fruitland Park",
+   "state": "FL",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@UPCFruitlandPark",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
   }
  ],
  "GA": [
@@ -3665,6 +3821,58 @@
    "youtube_alt": [],
    "website": "https://www.pentecostalswayx.com",
    "check": "website"
+  },
+  {
+   "name": "First Pentecostal Church of Buford",
+   "city": "Buford",
+   "state": "GA",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "Jordan Copeland; Tim Copeland (bishop)",
+   "youtube": "https://www.youtube.com/fpcbuford",
+   "youtube_alt": [],
+   "website": "https://fpcbuford.com/",
+   "check": "search"
+  },
+  {
+   "name": "First UPC Augusta Ga",
+   "city": "Augusta",
+   "state": "GA",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@FirstUPCAugustaGa",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
+  },
+  {
+   "name": "Life United Pentecostal Church In Toccoa Georgia",
+   "city": "Toccoa",
+   "state": "GA",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@PastorMikeRobertCroft",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
+  },
+  {
+   "name": "Pentecostals of Statesboro",
+   "city": "Statesboro",
+   "state": "GA",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@PentecostalsofStatesboro",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
   }
  ],
  "IA": [
@@ -4386,6 +4594,19 @@
    "youtube_alt": [],
    "website": "http://www.truthchurchw.com",
    "check": "website"
+  },
+  {
+   "name": "ApostolicHouseOfPrayerChicago",
+   "city": "Chicago",
+   "state": "IL",
+   "country": "USA",
+   "org": "PAW",
+   "org_full": "Pentecostal Assemblies of the World (PAW)",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@Bishopbelljr",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
   }
  ],
  "IN": [
@@ -4397,10 +4618,12 @@
    "org": "PAW",
    "org_full": "PAW",
    "pastor": "Suffragan Bishop Eddie Robinson",
-   "youtube": "https://www.youtube.com/playlist?list=PLFcNRNKCtjVEh1vE1WDD_XSoUpc2qgcnr",
-   "youtube_alt": [],
+   "youtube": "https://www.youtube.com/@christtempleandersonin2363",
+   "youtube_alt": [
+    "https://www.youtube.com/playlist?list=PLFcNRNKCtjVEh1vE1WDD_XSoUpc2qgcnr"
+   ],
    "website": "http://www.ctcanderson.org",
-   "check": "playlist"
+   "check": "website"
   },
   {
    "name": "First Pentecostal Church Anderson",
@@ -5438,6 +5661,19 @@
    "youtube_alt": [],
    "website": "https://www.thecrossrds.com",
    "check": "website"
+  },
+  {
+   "name": "The Anchor United Pentecostal Church",
+   "city": "Richmond",
+   "state": "KY",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "Jeff Marcum",
+   "youtube": "https://www.youtube.com/@TheAnchorUPC",
+   "youtube_alt": [],
+   "website": "https://theanchorupc.org/",
+   "check": "website"
   }
  ],
  "LA": [
@@ -6183,6 +6419,32 @@
    "youtube_alt": [],
    "website": "http://www.firstchurchwestlake.com",
    "check": "website"
+  },
+  {
+   "name": "Leesville First UPC",
+   "city": "Leesville",
+   "state": "LA",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@leesvillefirstupc7101",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
+  },
+  {
+   "name": "Pentecostals of Loranger",
+   "city": "Loranger",
+   "state": "LA",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@PentecostalsofLoranger",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
   }
  ],
  "MA": [
@@ -6268,7 +6530,7 @@
  "MD": [
   {
    "name": "True Apostolic Church and Youth World Ministries Center",
-   "city": "",
+   "city": "Brentwood",
    "state": "MD",
    "country": "USA",
    "org": "PAW",
@@ -6498,6 +6760,32 @@
    "youtube": "https://www.youtube.com/@crossroadsapostolicchurchmd",
    "youtube_alt": [],
    "website": "https://www.cacfamily.com",
+   "check": "website"
+  },
+  {
+   "name": "Abundant Life Church",
+   "city": "Rosedale",
+   "state": "MD",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "David Reever",
+   "youtube": "https://www.youtube.com/myabundantlifechurch",
+   "youtube_alt": [],
+   "website": "https://abundantlifebaltimore.com",
+   "check": "website"
+  },
+  {
+   "name": "Re.Church21",
+   "city": "Severn",
+   "state": "MD",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "Michael Jette",
+   "youtube": "https://www.youtube.com/ReChurch21",
+   "youtube_alt": [],
+   "website": "https://rechurch21.org",
    "check": "website"
   }
  ],
@@ -7166,6 +7454,58 @@
    "youtube_alt": [],
    "website": "",
    "check": "search"
+  },
+  {
+   "name": "Turning Point Church of Rochester",
+   "city": "Rochester",
+   "state": "MI",
+   "country": "USA",
+   "org": "ALJC",
+   "org_full": "Assemblies of the Lord Jesus Christ (ALJC)",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@tpcrochester",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
+  },
+  {
+   "name": "Landmark UPC",
+   "city": "Marquette",
+   "state": "MI",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@LandmarkUPC-sf3wl",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
+  },
+  {
+   "name": "Saginaw Valley United Pentecostal Church",
+   "city": "Saginaw",
+   "state": "MI",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@SaginawValleyUPC",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
+  },
+  {
+   "name": "UPC of Owosso",
+   "city": "Owosso",
+   "state": "MI",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@upcofowosso2552",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
   }
  ],
  "MN": [
@@ -7441,6 +7781,19 @@
    "youtube_alt": [],
    "website": "https://www.winonachurch.com",
    "check": "website"
+  },
+  {
+   "name": "United Pentecostal Church of Fergus Falls",
+   "city": "Fergus Falls",
+   "state": "MN",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@unitedpentecostalchurchoff3846",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
   }
  ],
  "MO": [
@@ -7608,10 +7961,12 @@
    "org": "UPCI",
    "org_full": "UPCI",
    "pastor": "Scott Breedlove",
-   "youtube": "https://www.youtube.com/playlist?list=PLDUc2X4wwDV9R4ICYMHS6KqChKIWzd-4U",
-   "youtube_alt": [],
+   "youtube": "https://www.youtube.com/@LandmarkChurchUPC",
+   "youtube_alt": [
+    "https://www.youtube.com/playlist?list=PLDUc2X4wwDV9R4ICYMHS6KqChKIWzd-4U"
+   ],
    "website": "http://www.landmarkjeffcity.org",
-   "check": "playlist"
+   "check": "website"
   },
   {
    "name": "Apostolic Revival Church",
@@ -8082,6 +8437,19 @@
    "youtube_alt": [],
    "website": "http://www.crossroadswentzville.org",
    "check": "website"
+  },
+  {
+   "name": "Calvary United Pentecostal Church",
+   "city": "Jackson",
+   "state": "MO",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@calvaryupcjackson",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
   }
  ],
  "MS": [
@@ -8348,6 +8716,71 @@
    "youtube_alt": [],
    "website": "http://wordaliveupc.com",
    "check": "website"
+  },
+  {
+   "name": "Bethlehem Church",
+   "city": "Potts Camp",
+   "state": "MS",
+   "country": "USA",
+   "org": "ALJC",
+   "org_full": "Assemblies of the Lord Jesus Christ (ALJC)",
+   "pastor": "Jonathan Vazquez",
+   "youtube": "https://www.youtube.com/@BethlehemChurchPC",
+   "youtube_alt": [],
+   "website": "https://www.bethchurch.org",
+   "check": "search"
+  },
+  {
+   "name": "Victory Church of the Lord Jesus Christ",
+   "city": "New Albany",
+   "state": "MS",
+   "country": "USA",
+   "org": "ALJC",
+   "org_full": "Assemblies of the Lord Jesus Christ (ALJC)",
+   "pastor": "Mark Bishop",
+   "youtube": "https://www.youtube.com/channel/UCEKPWU5DJ3fixrN_3Rnp07Q",
+   "youtube_alt": [],
+   "website": "https://vclive.org",
+   "check": "website"
+  },
+  {
+   "name": "Bethel United Apostolic Church",
+   "city": "Olive Branch",
+   "state": "MS",
+   "country": "USA",
+   "org": "ALJC",
+   "org_full": "Assemblies of the Lord Jesus Christ (ALJC)",
+   "pastor": "Lee Cook",
+   "youtube": "https://www.youtube.com/channel/UC0aVBz0BdkXSJU2lbx3m1zQ",
+   "youtube_alt": [],
+   "website": "https://bethelchurchcares.org",
+   "check": "website"
+  },
+  {
+   "name": "Bethlehem Church of Starkville",
+   "city": "Starkville",
+   "state": "MS",
+   "country": "USA",
+   "org": "ALJC",
+   "org_full": "Assemblies of the Lord Jesus Christ (ALJC)",
+   "pastor": "Brandon Frazier",
+   "youtube": "https://www.youtube.com/@BCStarkville",
+   "youtube_alt": [],
+   "website": "https://bcstark.org",
+   "check": "website"
+  },
+  {
+   "name": "Jesus Name Community Church",
+   "city": "Walnut",
+   "state": "MS",
+   "country": "USA",
+   "org": "ALJC",
+   "org_full": "Assemblies of the Lord Jesus Christ (ALJC)",
+   "pastor": "Cory Porterfield",
+   "youtube": "https://www.youtube.com/@jnccmedia800",
+   "youtube_alt": [],
+   "website": "https://jncconline.com",
+   "check": "search"
   }
  ],
  "MT": [
@@ -8705,6 +9138,32 @@
    "youtube_alt": [],
    "website": "https://www.heavenview.org",
    "check": "website"
+  },
+  {
+   "name": "First Pentecostal Church of Durham",
+   "city": "Durham",
+   "state": "NC",
+   "country": "USA",
+   "org": "WPF",
+   "org_full": "Worldwide Pentecostal Fellowship (WPF)",
+   "pastor": "Nathaniel Urshan",
+   "youtube": "https://www.youtube.com/channel/UCECTonmmBHXfKDlqpqbHLDA",
+   "youtube_alt": [],
+   "website": "https://fpcdurham.org",
+   "check": "website"
+  },
+  {
+   "name": "Solid Rock United Pentecostal Church",
+   "city": "Raeford",
+   "state": "NC",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@solidrockupcofraeford",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
   }
  ],
  "ND": [
@@ -10233,6 +10692,19 @@
    "youtube_alt": [],
    "website": "https://theanchor.church",
    "check": "website"
+  },
+  {
+   "name": "Nelsonville Cornerstone UPCI",
+   "city": "Nelsonville",
+   "state": "OH",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@nelsonvillecornerstoneupci8417",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
   }
  ],
  "OK": [
@@ -10666,6 +11138,32 @@
    "youtube_alt": [],
    "website": "https://www.landmarkpentecostalchurch.org",
    "check": "website"
+  },
+  {
+   "name": "New Life Checotah United Pentecostal Church",
+   "city": "Checotah",
+   "state": "OK",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@newlifechecotahunitedpente2424",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
+  },
+  {
+   "name": "United Pentecostals of Broken Arrow",
+   "city": "Broken Arrow",
+   "state": "OK",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@unitedpentecostalsofbroken4660",
+   "youtube_alt": [],
+   "website": "https://baupc.org",
+   "check": "search"
   }
  ],
  "OR": [
@@ -11925,6 +12423,47 @@
    "org_full": "UPCI",
    "pastor": "Clayton Neal",
    "youtube": "https://www.youtube.com/channel/UC7Ro4g93rb86-Rd_rYbI7eA",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
+  },
+  {
+   "name": "Christian Life Church",
+   "city": "Bartlett",
+   "state": "TN",
+   "country": "USA",
+   "org": "WPF",
+   "org_full": "Worldwide Pentecostal Fellowship (WPF)",
+   "pastor": "Caleb Adams",
+   "youtube": "https://www.youtube.com/@CLCMemphis",
+   "youtube_alt": [
+    "https://www.youtube.com/c/ChristianLifeMemphis"
+   ],
+   "website": "https://clcmemphis.life",
+   "check": "website"
+  },
+  {
+   "name": "First United Pentecostal Church",
+   "city": "Lawrenceburg",
+   "state": "TN",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@1stUPCLawrenceburgTn",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
+  },
+  {
+   "name": "Camden First United Pentecostal Church",
+   "city": "Camden",
+   "state": "TN",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@camden1stupc",
    "youtube_alt": [],
    "website": "",
    "check": "search"
@@ -13748,6 +14287,97 @@
    "youtube_alt": [],
    "website": "http://www.jnpctherefuge.org",
    "check": "website"
+  },
+  {
+   "name": "Apostolic Temple United Pentecostal Church",
+   "city": "El Paso",
+   "state": "TX",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "Paul Rivero; Stephanie Rivero",
+   "youtube": "https://www.youtube.com/@apostolictempleupc5123",
+   "youtube_alt": [],
+   "website": "https://myat.church/",
+   "check": "website"
+  },
+  {
+   "name": "Buna United Pentecostal Church",
+   "city": "Buna",
+   "state": "TX",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@BunaUnitedPentecostalChurch",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
+  },
+  {
+   "name": "Moss Hill United Pentecostal Church",
+   "city": "Moss Hill",
+   "state": "TX",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@MossHillUPC",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
+  },
+  {
+   "name": "New Life United Pentecostal Church",
+   "city": "Liberty",
+   "state": "TX",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@NLUPC",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
+  },
+  {
+   "name": "Orangefield United Pentecostal Church",
+   "city": "Orangefield",
+   "state": "TX",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "Wyatt Weir",
+   "youtube": "https://www.youtube.com/@OrangefieldUPC",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
+  },
+  {
+   "name": "Rosevine UPC",
+   "city": "Rosevine",
+   "state": "TX",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@rosevineupc8285",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
+  },
+  {
+   "name": "The Pentecostals of Weslaco",
+   "city": "Weslaco",
+   "state": "TX",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "",
+   "youtube": "https://www.youtube.com/@powchurch6271",
+   "youtube_alt": [],
+   "website": "",
+   "check": "search"
   }
  ],
  "UT": [
@@ -14750,6 +15380,19 @@
    "youtube_alt": [],
    "website": "https://www.bonnieviewministries.com",
    "check": "website"
+  },
+  {
+   "name": "Ravenswood United Pentecostal Church",
+   "city": "Ravenswood",
+   "state": "WV",
+   "country": "USA",
+   "org": "UPCI",
+   "org_full": "UPCI",
+   "pastor": "David Johnston",
+   "youtube": "https://www.youtube.com/@ravenswoodunitedpentecosta196",
+   "youtube_alt": [],
+   "website": "http://www.rwoodupc.org/",
+   "check": "search"
   }
  ],
  "WY": [
